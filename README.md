@@ -1,6 +1,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FF0000&center=true&vCenter=true&width=900&lines=Sraban+Kumar+Singh;Cybersecurity+Learner;CTF+Player;Linux+%7C+Networking+%7C+Web+Security" />
 
-<h1 align="center">💀 ig-rajput</h1>
+<h1 align="center">👉 ig-rajput</h1>
 
 # 💫 About Me:
 
