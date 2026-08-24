@@ -72,10 +72,10 @@ I prefer breaking lab environments instead of consuming tutorials without execut
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sraban-kumar-singh-972583249/)
 
-[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:singhrajputsk6@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:rajput.offsecs@gmail.com)
 
 
-# 📊 GitHub Stats:
+# 📊 GitHub Status:
 
 ![](https://github-readme-stats.vercel.app/api?username=Ig-rajput&theme=shadow_red&show_icons=true)
 
